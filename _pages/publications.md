@@ -20,6 +20,11 @@ Find descriptions of my research works under **[Research](research.md)**.
 
 ⭑ Co-first Author
 
+- **Confinement-stabilized heralded quantum memory** †<br>
+  S Sadugol, D Serrano, A Yosifov, A Iyer, V Vedral, **J Sun**<br>
+  *arxiv:2612.10881
+
+
 - **Exponential advantage in quantum observation with one extra qubit** †<br>
   Z Du, X Ma, V Vedral, **J Sun**<br>
   *arxiv:2611.30876*

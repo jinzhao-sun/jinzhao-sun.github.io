@@ -7,7 +7,7 @@ author_profile: false
 
 
 
-I have a broad interest in quantum computing, quantum information, and quantum many-body physics. Let us explore a few topics that I have been interested in.
+I have a broad interest in quantum computing, quantum information, and quantum many-body physics. Let us explore a few topics that I have been interested in. Note this is a bit outdated. Find more under the Publication section!
 
 * [Quantum computing](#quantum-computing)
   *  Eigenstate problems

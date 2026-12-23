@@ -20,16 +20,16 @@ Find descriptions of my research works under **[Research](research.md)**.
 
 ⭑ Co-first Author
 
-- **Confinement-stabilized heralded quantum memory** †<br>
+- 🔹 **Confinement-stabilized heralded quantum memory** †<br>
   S Sadugol, D Serrano, A Yosifov, A Iyer, V Vedral, **J Sun**<br>
   *arxiv:2612.10881
 
 
-- **Exponential advantage in quantum observation with one extra qubit** †<br>
+- 🔹 **Exponential advantage in quantum observation with one extra qubit** †<br>
   Z Du, X Ma, V Vedral, **J Sun**<br>
   *arxiv:2611.30876*
  
-- **Complex quasiprobabilities as measurable temporal interference** †<br>
+- 🔹 **Complex quasiprobabilities as measurable temporal interference** †<br>
   W Dong, A Yosifov, **J Sun**<br>
   *arXiv:2611.22643*
 

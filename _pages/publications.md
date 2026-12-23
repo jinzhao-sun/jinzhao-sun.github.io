@@ -21,7 +21,7 @@ Find descriptions of my research works under **[Research](research.md)**.
 ⭑ Co-first Author
  
 - **Error-bounded adaptive quantum simulation of open quantum dynamics** †<br>
-  Teng Ma, Shintaro Ae, Alexander Yosifov, Jinzhao Sun
+  T Ma, Shintaro Ae, A Yosifov,  **J Sun**<br>
   *arxiv:2612.35373*
 
 - 🔹 **Confinement-stabilized heralded quantum memory** †<br>
